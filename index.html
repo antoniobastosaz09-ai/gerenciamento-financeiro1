@@ -31,7 +31,7 @@ const monthLabel=m=>{const [y,mo]=m.split('-');return new Date(Number(y),Number(
 // Se frontend e backend estiverem no mesmo projeto/domínio da Vercel, deixe vazio.
 // Se o backend estiver em outra implantação, informe a URL completa, sem barra final.
 // Exemplo: const API_BASE_URL = 'https://seu-backend.vercel.app';
-const API_BASE_URL = window.API_BASE_URL || 'https://gesrenciamento-financeiro-60wdmqzg8.vercel.app';
+const API_BASE_URL = window.API_BASE_URL || 'https://gesrenciamento-financeiro.vercel.app/';
 const apiUrl = path => `${API_BASE_URL}${path}`;
 
 function App(){
